@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uploads</title>
+
+    <style>
+       body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    background: #47c149;
+}
+
+h1{
+    color: #2d3748;
+    margin-bottom: 30px;
+}
+
+form{
+    background: white;
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+input{
+    display: block;
+    margin: 15px auto;
+    margin-right: 550px; /* tumhara layout same rakha */
+}
+
+input[type="file"]{
+    border: 2px dashed #4f46e5;
+    padding: 20px;
+    border-radius: 10px;
+    background: #eef2ff;
+    cursor: pointer;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover{
+    background: #3730a3;
+    transform: translateY(-2px);
+}
+
+button:active{
+    transform: translateY(0);
+}
+    </style>
+</head>
+<body>
+    <h1>File Upload</h1>
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+<input type="file" name="profileImage"/>
+<button type="submit">Upload</button>
+    </form>
+    
+</body>
+</html>
